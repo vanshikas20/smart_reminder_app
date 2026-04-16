@@ -6,7 +6,8 @@ plugins {
 
 android {
     namespace = "com.example.smart_reminder_app"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 35  // Use explicit value instead of flutter.compileSdkVersion
+
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -21,8 +22,9 @@ android {
 
     defaultConfig {
         applicationId = "com.example.smart_reminder_app"
+        // Minimum SDK 21 is fine; exact alarms work from SDK 23+
         minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        targetSdk = 35
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
